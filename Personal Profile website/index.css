@@ -1,0 +1,91 @@
+.Header {
+
+display: flex;
+background-color: #235347;
+justify-content: center;
+align-items: center;
+border: 0px;
+padding: 0px;
+margin-top: -130px;
+position: fixed;
+width: 100%;
+color: #DAF1DE;
+font-weight: bold;
+font-family: 'Helvetica Neue',Arial, sans-serif;
+font-size: 16px;
+text-alignL: center;
+}
+
+.slogan-and-search {
+display: flex;
+flex-direction: column;
+justify-content: justify;
+align-items: center;
+background-color: ;
+}
+.search-bar {
+margin-left: 450px
+margin: 0px;
+}
+.search {
+border-radius: 15px;
+border-width: 1px;
+border-style: solid;
+border-color: #8EB69B;
+
+padding-right: 150px;
+padding-top: 10px;
+}
+
+.Nav-tools {
+margin-left: 1000px;
+margin-bottom: 5px;
+}
+
+body {
+background-color: #8EB69B;
+padding: 0px;
+margin: 0px;
+border: 0px;
+}
+
+.Home {
+margin-top: 100px
+
+}
+
+.codebg {
+display: block;
+width: 100%;
+}
+
+.overlay-text {
+position: absolute;
+top: 50%;
+left 50%;
+transform: translate(-50%, -50%);
+color:white;
+background-color: rgba(0,0,0,0.001);
+padding-top:20px;
+paddind: 10px 20px;
+margin-left: 650px;
+justify: center;
+text-align: center;
+font-size: 120px
+}
+
+img {
+max-width: 100%;
+height: auto;
+padding: 0px;
+margin: 0px;
+}
+
+.Footer {
+background-color: #DAF1DE;
+
+}
+.Footer-text {
+margin-top: 20px
+margin-bottom: -10px
+}
